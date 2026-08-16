@@ -1,0 +1,155 @@
+{
+  "bug_mutable_default.py": {
+    "expected": [
+      {
+        "line": 1,
+        "rule": "mutable-default-arg"
+      },
+      {
+        "line": 6,
+        "rule": "mutable-default-arg"
+      },
+      {
+        "line": 11,
+        "rule": "mutable-default-arg"
+      }
+    ],
+    "clean": false
+  },
+  "bug_exceptions.py": {
+    "expected": [
+      {
+        "line": 5,
+        "rule": "bare-except"
+      },
+      {
+        "line": 12,
+        "rule": "silenced-exception"
+      }
+    ],
+    "clean": false
+  },
+  "bug_none_compare.py": {
+    "expected": [
+      {
+        "line": 2,
+        "rule": "compare-none-eq"
+      },
+      {
+        "line": 4,
+        "rule": "compare-none-eq"
+      }
+    ],
+    "clean": false
+  },
+  "bug_secrets.py": {
+    "expected": [
+      {
+        "line": 1,
+        "rule": "hardcoded-secret"
+      },
+      {
+        "line": 6,
+        "rule": "hardcoded-secret"
+      }
+    ],
+    "clean": false
+  },
+  "bug_sql.py": {
+    "expected": [
+      {
+        "line": 2,
+        "rule": "sql-injection"
+      },
+      {
+        "line": 7,
+        "rule": "sql-injection"
+      }
+    ],
+    "clean": false
+  },
+  "bug_network.py": {
+    "expected": [
+      {
+        "line": 5,
+        "rule": "request-without-timeout"
+      },
+      {
+        "line": 9,
+        "rule": "request-without-timeout"
+      }
+    ],
+    "clean": false
+  },
+  "bug_eval.py": {
+    "expected": [
+      {
+        "line": 2,
+        "rule": "dangerous-eval"
+      },
+      {
+        "line": 6,
+        "rule": "dangerous-eval"
+      }
+    ],
+    "clean": false
+  },
+  "bug_misc.py": {
+    "expected": [
+      {
+        "line": 3,
+        "rule": "unused-import"
+      },
+      {
+        "line": 7,
+        "rule": "shadowed-builtin"
+      },
+      {
+        "line": 10,
+        "rule": "open-without-context"
+      }
+    ],
+    "clean": false
+  },
+  "bug_assert.py": {
+    "expected": [
+      {
+        "line": 2,
+        "rule": "assert-for-validation"
+      },
+      {
+        "line": 3,
+        "rule": "assert-for-validation"
+      }
+    ],
+    "clean": false
+  },
+  "clean_defaults.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_exceptions.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_none_and_net.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_secrets_and_sql.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_files_and_eval.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_imports.py": {
+    "expected": [],
+    "clean": true
+  },
+  "clean_future_and_typing.py": {
+    "expected": [],
+    "clean": true
+  }
+}
